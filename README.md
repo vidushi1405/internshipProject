@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 📊 Excel Analyzer Platform
 
 An all-in-one Excel analysis platform that allows users to upload `.xlsx` or `.xls` files, analyze data visually with 2D and 3D charts, and view their file history — all in a clean dashboard. Admins can manage users and monitor usage statistics.
@@ -86,3 +87,6 @@ Narendra Goud
 
 
 
+=======
+# internshipProject
+>>>>>>> f419e87d898d90d916386e1ca1447ad21634ad7f
