@@ -2,8 +2,8 @@ import React, { Suspense, useMemo, useState } from 'react';
 import { Canvas } from '@react-three/fiber';
 import { OrbitControls, Text } from '@react-three/drei';
 import Select from 'react-select';
-import { useOutletContext } from 'react-router-dom';
 import { FiBox } from 'react-icons/fi';
+import { useAuth } from '../components/AuthContext'; // Import useAuth hook
 
 const Bar = ({ position, size, color }) => (
   <mesh position={position}>
@@ -49,7 +49,7 @@ const ThreeDChartComponent = ({ data, xAxisKey, yAxisKey, zAxisKey }) => {
 };
 
 const ThreeDChartPage = () => {
-  const { excelData, columnHeaders } = useOutletContext();
+  const { excelData, columnHeaders } = useAuth(); // Corrected hook call
   const [xAxisKey, setXAxisKey] = useState(null);
   const [yAxisKey, setYAxisKey] = useState(null);
   const [zAxisKey, setZAxisKey] = useState(null);
